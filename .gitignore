@@ -1,0 +1,9 @@
+.venv/
+.venv/.
+
+__pychache__
+
+*.__pychache__
+
+
+*.pyc
