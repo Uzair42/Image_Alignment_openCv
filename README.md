@@ -1,0 +1,11 @@
+# Image Aliginment using the OpenCv 
+ - OpenCv with powerfull and usefull algos helps to algin images as per tamplate 
+ - using the orb object spacifiing the number of features to detect in images
+ - and then detect those feature and compute
+ - it give keypoints , that points corresponds to imges and template
+ - with dicriptors
+ - after having keypoints and dicrriptors we have to compare
+ - and match thenm
+ - after matching them 10% of low distance points
+ - having homgpy point
+ - use wrap the percpective to algin the image 
