@@ -91,9 +91,15 @@ def align_images(image, template, max_features=500, keep_percent=0.15):
 ![scan image ](./scans/scanned-form.jpg)
 
 ---
+---
 
 # Keypoints we found 
+---
+---
 
 - final output image
 
 ![Aligned image ](./outputImage.png)
+
+---
+---
